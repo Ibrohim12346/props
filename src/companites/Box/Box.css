@@ -1,0 +1,73 @@
+.info {
+  display: flex;
+  gap: 10px;
+}
+.info2 {
+  background-color: #fff7e6;
+  text-align: center;
+  padding: 40px 30px;
+  border-radius: 20px;
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.1);
+  transition: all 0.4s ease;
+  width: 280px;
+  cursor: pointer;
+}
+
+.info2 img {
+  width: 150px;
+  height: 150px;
+  border-radius: 15px;
+  object-fit: cover;
+  transition: transform 0.4s ease;
+}
+
+.info2 h3 {
+  font-size: 26px;
+  font-weight: 700;
+  color: #333;
+  margin-top: 15px;
+  transition: color 0.3s ease;
+}
+
+.info2 p {
+  font-size: 18px;
+  color: #555;
+  margin: 10px 0 20px;
+  transition: color 0.3s ease;
+}
+
+.info2 button {
+  background-color: #ff914d;
+  color: #fff;
+  border: none;
+  padding: 10px 22px;
+  border-radius: 25px;
+  font-size: 16px;
+  font-weight: 600;
+  transition: all 0.3s ease;
+}
+
+/* === Hover effektlar === */
+.info2:hover {
+  transform: translateY(-10px) scale(1.05);
+  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.15);
+  background-color: #fff3d1;
+}
+
+.info2:hover img {
+  transform: scale(1.1) rotate(3deg);
+}
+
+.info2:hover h3 {
+  color: #ff7b00;
+}
+
+.info2:hover p {
+  color: #333;
+}
+
+.info2 button:hover {
+  background-color: #ffb347;
+  box-shadow: 0 4px 12px rgba(255, 145, 77, 0.5);
+  transform: scale(1.1);
+}
